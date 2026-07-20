@@ -12,3 +12,8 @@ sudo apt full-upgrade -y
 
 # 4. Install the required utilities
 sudo apt install -y curl git jq tar ca-certificates
+
+#sudo apt remove --purge -y *
+sudo apt --fix-broken install -y
+sudo apt full-upgrade -y
+sudo apt install -y curl git jq tar ca-certificates
